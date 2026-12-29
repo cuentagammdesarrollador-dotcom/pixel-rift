@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "rust/engine",
+    "rust/game",
+    "rust/ui",
+    "rust/assets",
+    "rust/cli"
+]
+resolver = "2"

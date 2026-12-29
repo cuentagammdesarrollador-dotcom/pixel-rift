@@ -1,0 +1,40 @@
+# Pixel Rift — Canon & Asset Manifest
+version: "2.0"
+game: "Pixel Rift"
+worlds:
+  - id: world_01
+    name_es: "Pradera Rota"
+    boss: "Rey Hongo"
+  - id: world_02
+    name_es: "Cueva Cristal"
+    boss: "Araña Reina"
+  - id: world_03
+    name_es: "Nieve Eterna"
+    boss: "Yeti Gigante"
+  - id: world_04
+    name_es: "Desierto Olvidado"
+    boss: "Faraón Hueco"
+  - id: world_05
+    name_es: "Playa Abisal"
+    boss: "Kraken Pequeño"
+  - id: world_06
+    name_es: "Castillo Umbrío"
+    boss: "Caballero Hueco"
+  - id: world_07
+    name_es: "Cielo Fracturado"
+    boss: "Ángel Caído"
+  - id: world_08
+    name_es: "Selva Perdida"
+    boss: "Serpiente Emplumada"
+  - id: world_09
+    name_es: "Volcán Ardiente"
+    boss: "Golem de Magma"
+  - id: world_10
+    name_es: "Ciudad Neón"
+    boss: "Hacker Fantasma"
+  - id: world_11
+    name_es: "Espacio Profundo"
+    boss: "Almirante Vacío"
+  - id: world_12
+    name_es: "Núcleo Rift"
+    boss: "Nexo"
