@@ -1,9 +1,9 @@
 [workspace]
 members = [
-    "rust/engine",
-    "rust/game",
-    "rust/ui",
-    "rust/assets",
-    "rust/cli"
+    "engine",
+    "game",
+    "ui",
+    "assets",
+    "cli"
 ]
 resolver = "2"
