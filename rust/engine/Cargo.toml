@@ -1,0 +1,9 @@
+[package]
+name = "pixel_rift_engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+glam = "0.29"
+thiserror = "2.0"
+log = "0.4"
