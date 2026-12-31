@@ -1,0 +1,8 @@
+[package]
+name = "pixel_rift_game"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pixel_rift_engine = { path = "../engine" }
+hecs = "0.10"

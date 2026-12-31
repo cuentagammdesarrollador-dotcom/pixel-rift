@@ -1,3 +1,9 @@
-name = "pixel_rift"
-description = "Pixel Rift - Official Monorepo Workspace"
-version = "0.1.0"
+[workspace]
+members = [
+    "rust/engine",
+    "rust/game",
+    "rust/ui",
+    "rust/assets",
+    "rust/cli"
+]
+resolver = "2"

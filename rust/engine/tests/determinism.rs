@@ -27,7 +27,10 @@ fn test_golden_determinism_and_physics() {
         });
     }
 
-    let final_pos = world.get::<&Transform>(entity).unwrap().position;
+    let final_pos = world.get::<Transform>(entity).unwrap().position;
+    // Golden reference hash / expected final position for 600 deterministic steps at 60Hz
+    assert_eq!(final_pos.x, 713.33276, "Golden X position mismatch");
+    assert_eq!(final_pos.y, 19232.666, "Golden Y position mismatch");
 
     // Repetir simulación idéntica para verificar determinismo exacto por checksum/posición final
     let mut world2 = World::new();
@@ -48,7 +51,7 @@ fn test_golden_determinism_and_physics() {
         });
     }
 
-    let final_pos2 = world2.get::<&Transform>(entity2).unwrap().position;
+    let final_pos2 = world2.get::<Transform>(entity2).unwrap().position;
 
     assert_eq!(final_pos, final_pos2, "¡Determinismo estricto falló! Las posiciones finales no coinciden.");
     assert!(final_pos.y > 0.0, "El jugador debe haber interactuado con la gravedad y la plataforma.");

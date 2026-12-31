@@ -1,0 +1,14 @@
+[package]
+name = "pixel_rift_cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pixel-rift"
+path = "src/main.rs"
+
+[dependencies]
+pixel_rift_engine = { path = "../engine" }
+pixel_rift_game = { path = "../game" }
+pixel_rift_ui = { path = "../ui" }
+pixel_rift_assets = { path = "../assets" }

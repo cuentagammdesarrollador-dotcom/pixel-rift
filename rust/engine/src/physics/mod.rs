@@ -63,6 +63,7 @@ pub mod aabb {
         (new_pos, grounded)
     }
 
+    #[allow(clippy::too_many_arguments)]
     pub fn apply_platformer_physics(
         transform: &mut Transform,
         controller: &mut PlatformerController,
